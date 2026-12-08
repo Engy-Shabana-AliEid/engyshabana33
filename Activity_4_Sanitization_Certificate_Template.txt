@@ -1,0 +1,30 @@
+MEDIA SANITIZATION CERTIFICATE — TEMPLATE (NOT A COMPLETION CERTIFICATE)
+
+Organization / Lab:
+Work order / case ID:
+Device owner / authorizing person:
+Written approval reference:
+Device type (HDD / SSD / USB):
+Manufacturer / Model:
+Serial number:
+Capacity / Interface:
+Media condition / firmware:
+Data sensitivity:
+Sanitization method (Clear / Purge / Destroy):
+Specific technique / approved standard:
+Tool / vendor / version:
+Operator:
+Second-person target verification:
+Start date/time/timezone:
+End date/time/timezone:
+Tool completion result:
+Errors / anomalies:
+Verification performed and evidence:
+Validation decision (Approve / Reject / Pending):
+Final disposition:
+Exceptions / notes:
+Operator signature:
+Validator / approver signature:
+Date:
+
+IMPORTANT: Leave all fields blank until a real, authorized sanitization operation is completed. Do not sign or represent this template as proof of sanitization.

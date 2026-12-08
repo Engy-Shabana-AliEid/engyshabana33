@@ -1,0 +1,13 @@
+ACTIVITY 2 — PERSONAL EXECUTION SCREENSHOT CHECKLIST
+[ ] Autopsy version and OS details
+[ ] Authorized training image name/source (no sensitive data)
+[ ] SHA-256 command and actual output
+[ ] New case details
+[ ] Add Data Source selection
+[ ] Ingest module configuration
+[ ] Ingest completion / errors
+[ ] Artifact examination
+[ ] Timeline view
+[ ] Exported finding
+[ ] Final report excerpt
+Never create or label reference images as personal execution evidence.

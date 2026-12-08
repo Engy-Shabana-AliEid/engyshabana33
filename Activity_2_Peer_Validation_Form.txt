@@ -1,0 +1,19 @@
+PEER VALIDATION FORM — Activity 2
+Status: NOT COMPLETED until another team actually tests the manual.
+Tester/team:
+Date/time/timezone:
+Training image used and source:
+Autopsy version / OS:
+Steps attempted:
+1. Create case: Pass / Fail / Notes
+2. Add data source: Pass / Fail / Notes
+3. Ingest: Pass / Fail / Notes
+4. Locate target artifacts: Pass / Fail / Notes
+5. Create timeline: Pass / Fail / Notes
+6. Export findings: Pass / Fail / Notes
+7. Record SHA-256: Pass / Fail / Notes
+Unclear instructions:
+Errors encountered:
+Suggested revisions:
+Reviewer signature:
+Author revision summary and date:
